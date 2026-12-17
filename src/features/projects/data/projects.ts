@@ -8,8 +8,51 @@ import kidsRoom from '@/shared/assets/images/projects/unity-essentials-kids-room
 import sceneSelect from '@/shared/assets/images/projects/unity-essentials-scene-select.webp'
 import bedroom from '@/shared/assets/images/projects/unity-essentials-bedroom.webp'
 import type { Project } from '../types'
+import lastFrameCover from '@/shared/assets/images/projects/last-frame-cover.webp'
+import lastFrameMenu from '@/shared/assets/images/projects/last-frame-menu.webp'
+import lastFrameGameplay from '@/shared/assets/images/projects/last-frame-gameplay.webp'
+import lastFrameHud from '@/shared/assets/images/projects/last-frame-hud.webp'
+import lastFrameDefeat from '@/shared/assets/images/projects/last-frame-defeat.webp'
+import lastFrameEnding from '@/shared/assets/images/projects/last-frame-ending.webp'
+import lastFramePrologue from '@/shared/assets/images/projects/last-frame-prologue.webp'
+
+
 
 export const PROJECTS: readonly Project[] = [
+
+
+  {
+    slug: 'last-frame',
+    title: 'Last Frame',
+    tags: ['Unity', 'UI/UX', 'Modelado 3D', 'Arte narrativo'],
+    badges: ['The Strokes', 'Sigilo', 'WebGL'],
+    description:
+      'Un juego de sigilo con estética de caricatura de los 80. Guía a Ollie por un antiguo estudio de animación, usa tinta para distraer a los guardias y recupera las cintas de sus recuerdos antes de que El Reemplazo ocupe su lugar.',
+    contribution: {
+      title: 'Mi aporte · UI/UX, modelado 3D y arte',
+      body: 'Diseñé la interfaz del menú principal, el HUD y los avisos del tutorial. Modelé utilería 3D para los escenarios y participé en el diseño visual de El Reemplazo, el jefe final. También creé arte para la narrativa y la interfaz: el splash art inicial, las ilustraciones del prólogo, las proyecciones y las pantallas de derrota y cierre.',
+    },
+    image: {
+      src: lastFrameCover,
+      alt: 'Ollie junto a un carrete de película en la ilustración de apertura de Last Frame.',
+      fit: 'contain',
+    },
+    gallery: [
+      { src: lastFrameMenu, alt: 'Menú principal de Last Frame sobre un escenario con telones.' },
+      { src: lastFrameGameplay, alt: 'Tutorial de sigilo con los controles para agacharse.' },
+      { src: lastFrameHud, alt: 'Sistema visual del HUD con estados de vida, sigilo y tinta.' },
+      { src: lastFrameDefeat, alt: 'Ilustraciones de derrota al ser borrada o agotar el tiempo.' },
+      { src: lastFrameEnding, alt: 'Ilustraciones de cierre y marco para los créditos.' },
+      { src: lastFramePrologue, alt: 'Cuatro ilustraciones del prólogo de Ollie.' },
+    ],
+    links: [
+      {
+        label: 'Jugar en itch.io',
+        href: 'https://thevacuumgentleman.itch.io/last-frame',
+      },
+    ],
+  },
+  
   {
     slug: 'chaos-in-the-office',
     title: 'Chaos in the Office',
@@ -36,6 +79,9 @@ export const PROJECTS: readonly Project[] = [
     ],
     links: [{ label: 'Jugar en itch.io', href: 'https://lausmp.itch.io/chao-in-the-office' }],
   },
+
+  
+
   {
     slug: 'echoes',
     title: 'Echoes',
